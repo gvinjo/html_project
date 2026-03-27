@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Eczar:wght@600&display=swap');
+@font-face{
+    font-family: ss;
+    src:url(text.ttf);
+}
+@font-face{
+    font-family: head;
+    src:url(cank.ttf);
+}
+body{
+    background-color: whitesmoke;
+    width: 1280px;
+
+}
+#toolbar{
+    display: table;
+    background-color:rgba(36,36,36,255);
+    width: 100%;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+}
+
+#toolbar a{
+    padding-left: 10px;
+    padding-top: 20px;
+    padding-right: 100px;
+    padding-bottom: 25px;
+    display: table-cell;
+    vertical-align: middle;
+    height: 30px;
+    width: 1500px;
+}
+#options{
+    font-family: ss;
+    color: white;
+    font-size: x-large;
+}
+#options:hover{
+    color: red;
+}
+#name{
+    position: absolute;
+    top: 3px;
+    right: 1300px;
+    font-family: head;
+    font-size:30px;
+    color: white;
+}
+#content
+{
+    right: 0px;
+    left: 10px;
+    position: absolute;
+    top: 50px;
+    width: 100%;
+    height: 400px;
+    align-content: center;
+    margin: auto;
+    margin-top: 0px;
+    align-items: center;
+    color: black;
+}
+#header{
+    font-family: Eczar;
+    font-size: 50px;
+}
+#textox{
+    width: 200px;
+}
+#textbox{
+    margin-bottom: -20px;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+#gif{
+    margin-left: 200px;
+}
+#justbar{
+    width: 100%;
+    height: 60px;
+    background-color: rgba(36,36,36,255) ;
+    position: absolute;
+    top: 600px;
+    left: 0px;
+    right: 0px;
+}
+#buttons{
+    border: none;
+    height: 60px;
+    padding-left: 260px;
+    padding-right: 200px;
+    display: inline-block;
+    color: white;
+    font-family: ss;
+    background-color:rgba(36,36,36,255);
+    align-items:baseline;
+    font-size: x-large;
+}
+#buttons:hover{
+    color: red;
+}
+#buttons:focus{
+    background-color: red;
+    color: white;
+}
+.def{
+    background-color: red;
+}
+#table{
+    border:none;
+    position: absolute;
+    top: 700px;
+    align-items: center;
+    left:50px;
+    margin-right: 20px;
+    margin-left: 20px;
+
+}
+td{
+    margin-left: 60px;
+    position:relative;
+}
+.desc{
+    color: black;
+    position: absolute;
+}
+#kk:hover{
+    background-color: rgb(205, 205, 205);
+    font-size: 35px;
+    transition-duration: 0.5s;
+    color: red;
+}
+#kk{
+    padding-top: 50px;
+    padding-right: 70px;
+    font-family: ss;
+}
+#but{
+    background-color: whitesmoke;
+    color:black;
+    border-color: black;
+    padding: 10px;
+    font-family: ss;
+    font-size: 15px;
+}
+#but:hover{
+    background-color: gold ;
+    padding: 15px;
+    color: white;
+    transition-duration: 0.2s;
+}
+.price{
+    font-size: 25px;
+}

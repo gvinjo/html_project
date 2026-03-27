@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Eczar:wght@600&display=swap');
+@font-face{
+    font-family: ss;
+    src:url(text.ttf);
+}
+@font-face{
+    font-family: head;
+    src:url(cank.ttf);
+}
+body{
+    background-color: black;
+    width: 1280px;
+
+}
+#toolbar{
+    display: table;
+    background-color:black;
+    width: 100%;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+}
+
+#toolbar a{
+    padding-left: 10px;
+    padding-top: 20px;
+    padding-right: 100px;
+    padding-bottom: 25px;
+    display: table-cell;
+    vertical-align: middle;
+    height: 30px;
+    width: 1500px;
+}
+#options{
+    font-family: ss;
+    color:red;
+    font-size: x-large;
+}
+#options:hover{
+    color: white;
+}
+#name{
+    position: absolute;
+    top: 3px;
+    right: 1300px;
+    font-family: head;
+    font-size:30px;
+    color:  red;
+}
+#content
+{
+    position: absolute;
+    top: 50px;
+    height: 400px;
+    align-content: center;
+    right: 600px;
+    margin: auto;
+    margin-top: -100px;
+    align-items: center;
+    color: black;
+}
+#header{
+    font-family: Eczar;
+    font-size: 50px;
+}
+#textox{
+    width: 200px;
+}
+#textbox{
+    margin-bottom: -20px;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+#carti{
+    height: 500px;
+    border:none;
+}
+#content2{
+    position : absolute;
+    top: 270px;
+    left: -5px;
+}
+#carti2{
+    height: 900px;
+}
+#box1{
+    width:350px;
+    height: 370px;
+    background-color: white;
+    position: absolute;
+    top: 420px;
+    right: 730px;
+}
+#box2{
+    width:350px;
+    height: 370px;
+    background-color: white;
+    position: absolute;
+    top: 420px;
+    right: 360px;
+}
+#box3{
+    width:350px;
+    height: 370px;
+    background-color: white;
+    position: absolute;
+    top: 800px;
+    right: 730px;
+}
+#box4{
+    width:350px;
+    height: 370px;
+    background-color: white;
+    position: absolute;
+    top: 800px;
+    right: 360px;
+}
+#content3{
+    position: absolute;
+    right: 0px;
+    top:320px;
+    
+}
+#smoke{
+    height: 800px;
+    transform: rotate(20deg);
+}
+#pic{
+    padding-left: 50px;
+    padding-top: 10px;
+}
+#pic2{
+    padding-left: 70px;
+    padding-top: 0px;
+}
+#pic3{
+    padding-left: 55px;
+    padding-top: 30px;
+}
+#pic4{
+    padding-left: 70px;
+    padding-top: 20px;
+}
+#box1:hover{
+    background-color: red;
+    margin-right: 10px;
+    margin-top: -10px;
+    transition-duration: 0.5s;
+    color: black;
+}
+#box1:hover a{
+    transition-duration: 0.5s;
+    color: black;
+}
+#box2:hover{
+    background-color: red;
+    margin-right: -10px;
+    margin-top: -10px;
+    transition-duration: 0.5s;
+    color: black;
+}
+#box2:hover a{
+    transition-duration: 0.5s;
+    color: black;
+}
+#box3:hover{
+    background-color: red;
+    margin-right: 10px;
+    margin-top: 10px;
+    transition-duration: 0.5s;
+    color: black;
+}
+#box3:hover a{
+    transition-duration: 0.5s;
+    color: black;
+}
+#box4:hover{
+    background-color: red;
+    margin-right: -10px;
+    margin-top: 10px;
+    transition-duration: 0.5s;
+    color: black;
+
+}
+#box4:hover a{
+    transition-duration: 0.5s;
+    color: black;
+}
+#description{
+    color: red;
+    font-family: ss;
+    font-size: 25px;
+    display: block;
+    text-align:center;
+    margin-bottom: 20px;
+}
+#button{
+    border: solid;
+    border-color: black;
+    border-width: 1px;
+    background-color: white;
+    font-family: ss;
+    padding: 10px;
+    margin-left: 130px;
+    font-size: 20px;
+}
+#button:hover{
+    color: red;
+    background-color: black;
+}

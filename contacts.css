@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Eczar:wght@600&display=swap');
+@font-face{
+    font-family: ss;
+    src:url(text.ttf);
+}
+@font-face{
+    font-family: head;
+    src:url(cank.ttf);
+}
+body{
+    background-color:#ef212e;
+    width: 1280px;
+
+}
+#toolbar{
+    display: table;
+    background-color:#ef212e;
+    width: 100%;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+}
+
+#toolbar a{
+    padding-left: 10px;
+    padding-top: 20px;
+    padding-right: 100px;
+    padding-bottom: 25px;
+    display: table-cell;
+    vertical-align: middle;
+    height: 30px;
+    width: 1500px;
+}
+#options{
+    font-family: ss;
+    color:black;
+    font-size: x-large;
+}
+#options:hover{
+    color: white;
+}
+#name{
+    position: absolute;
+    top: 3px;
+    right: 1300px;
+    font-family: head;
+    font-size:30px;
+    color: black;
+}
+#carti{
+    height: 750px;
+    float: left;
+}
+#logos{
+    height: 50px;
+    align-items: center;
+}
+#logos2{
+    height: 70px;
+    margin-left: -38px;
+    align-items: center;
+}
+#contact{
+    font-family: ss;
+    font-size: 60px;
+}
+#contacts{
+    position: absolute;
+    top: 200px;
+    right: 600px;
+}
+#mobile{
+    margin-top: 50px;
+    display: flex;
+
+}
+#gmail{
+    margin-top: 50px;
+    display: flex;
+
+}
+#address{
+    margin-top: 50px;
+    display: flex;
+
+}
+#text{
+    font-size: 20px;
+    font-family: ss;
+    color: black;
+    margin-left: 10px;
+    margin-top: 15px;
+    align-items: center;
+}
+#text2{
+    font-size: 20px;
+    font-family: ss;
+    color: black;
+    margin-left: -10px;
+    margin-top: 25px;
+    align-items: center;
+}

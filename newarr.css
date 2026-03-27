@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Eczar:wght@600&display=swap');
+@font-face{
+    font-family: ss;
+    src:url(text.ttf);
+}
+@font-face{
+    font-family: head;
+    src:url(cank.ttf);
+}
+body{
+    background-color: black;
+    width: 1280px;
+
+}
+#toolbar{
+    display: table;
+    background-color:black;
+    width: 100%;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+}
+
+#toolbar a{
+    padding-left: 10px;
+    padding-top: 20px;
+    padding-right: 100px;
+    padding-bottom: 25px;
+    display: table-cell;
+    vertical-align: middle;
+    height: 30px;
+    width: 1500px;
+}
+#options{
+    font-family: ss;
+    color:red;
+    font-size: x-large;
+}
+#options:hover{
+    color: white;
+}
+#name{
+    position: absolute;
+    top: 3px;
+    right: 1300px;
+    font-family: head;
+    font-size:30px;
+    color:  red;
+}
+#content
+{
+    right: 0px;
+    left: 20px;
+    position: absolute;
+    top: 50px;
+    width: 100%;
+    height: 400px;
+    align-content: center;
+    margin: auto;
+    margin-top: 0px;
+    align-items: center;
+    color: black;
+}
+#header{
+    font-family: Eczar;
+    font-size: 50px;
+}
+#img1{
+    margin-bottom: 20px;
+    display: inline-block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 40%;
+}
+
+#justbar{
+    width: 100%;
+    height: 60px;
+    background-color: rgba(36,36,36,255) ;
+    position: absolute;
+    top: 600px;
+    left: 0px;
+    right: 0px;
+}
+.img1{
+    margin-top: 700px;
+}
+#coup1{
+    margin-left: 400px;
+}
+#coup2{
+    margin-left: 400px;
+}
+#coup3{
+    margin-left: 400px;
+}
+#coup4{
+    margin-left: 400px;
+}
